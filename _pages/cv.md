@@ -11,52 +11,43 @@ redirect_from:
 
 <p style="margin-bottom: 1.75em;">
   <a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary" download>
-    <i class="fas fa-file-pdf" aria-hidden="true"></i>&nbsp; Download CV (PDF)
+    <i class="fas fa-file-pdf" aria-hidden="true"></i>&nbsp; Télécharger le CV (PDF)
   </a>
 </p>
 
-## Education
-* **Ph.D. Candidate** in *[Field / Department]*, *[University]*, *YYYY – Present (expected YYYY)*
-  * Thesis: *[Working Dissertation Title]*
-  * Advisor: *[Advisor Name]*
-* **M.D. / Medical Degree** *(or M.Sc.)*, *[Medical School / University]*, *YYYY – YYYY*
+## Expérience Clinique & Responsabilités
+* **AAAA – Présent :** **Médecin Chef de Centre de Santé** *(ESSP)*
+  * *[Nom du Centre de Santé, Province / Ville, Maroc]*
+  * Direction médicale et administrative du centre, coordination de l'équipe soignante et gestion du parcours patient.
+  * Consultations de médecine générale, prise en charge et suivi des maladies chroniques, urgences de proximité et orientation hospitalière.
+* **AAAA – AAAA :** **Médecin Généraliste**
+  * *[Établissement / Structure de santé, Ville]*
+  * Consultations curatives et préventives, programmes de santé maternelle et infantile, éducation thérapeutique.
+* **AAAA – AAAA :** **Médecin Interne / Stagiaire Hospitalier**
+  * *[CHU / Hôpital, Services effectués]*
 
-## Clinical Training & Medical Experience
-* **YYYY – YYYY:** *[Clinical Role / Residency / Clerkship / Rotation]*
-  * *[Hospital / Medical Center, Department]*
-  * Key responsibilities: *[Patient care, diagnostics, clinical procedures, or multidisciplinary rounds]*
-* **YYYY – YYYY:** *[Clinical Rotation / Externship]*
-  * *[Hospital / Institution]*
+## Gestion, Santé Publique & Programmes Nationaux
+* Coordination et suivi des **programmes nationaux de santé** (PNI, SMI, lutte contre les maladies chroniques et transmissibles).
+* **Veille épidémiologique**, reporting sanitaire et liaison avec la délégation provinciale / autorité sanitaire régionale.
+* Gestion des dotations en **médicaments essentiels**, chaîne du froid et démarche d'amélioration continue de la qualité des soins.
 
-## Research Experience
-* **YYYY – Present:** Graduate Research Assistant / Ph.D. Researcher
-  * *[Lab / Research Unit, University]*
-  * Focus: *[Translational / clinical / biomedical research focus]*
-  * Supervisor: *[PI Name]*
-* **YYYY – YYYY:** Research Intern / Assistant
-  * *[Institution]*
-  * Focus: *[Study design, data analysis, or wet-lab / computational methods]*
+## Formation & Diplômes
+* **Doctorat en Médecine**, *[Faculté de Médecine et de Pharmacie, Université, Maroc]*, *AAAA*
+  * Thèse : *[Titre de la thèse de doctorat en médecine]*
+* **Formation complémentaire / DU / Master / Doctorat (PhD)** *(optionnel)* — *[Intitulé, Établissement, AAAA]*
 
-## Publications
+## Recherche & Publications
 <ul>{% for post in site.publications reversed %}
   {% include archive-single-cv.html %}
 {% endfor %}</ul>
 
-## Presentations & Talks
+## Communications & Formations
 <ul>{% for post in site.talks reversed %}
   {% include archive-single-talk-cv.html %}
 {% endfor %}</ul>
 
-## Teaching & Mentorship
-<ul>{% for post in site.teaching reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}</ul>
-
-## Honors, Grants & Fellowships
-* **YYYY:** *[Fellowship / Scholarship / Travel Award]*, *[Granting Organization]*
-* **YYYY:** *[Academic / Clinical Distinction]*, *[Institution]*
-
-## Skills, Certifications & Languages
-* **Clinical & Medical:** *[Certifications, clinical skills, or licensure]*
-* **Research & Analysis:** *[Biostatistics, R, Python, systematic reviews, clinical trial methodology]*
-* **Languages:** *[e.g., Arabic, French, English]*
+## Compétences & Langues
+* **Clinique & Soins primaires :** médecine générale, suivi chronique, triage d'urgence, médecine préventive.
+* **Gestion & Santé publique :** management d'équipe soignante, pilotage d'indicateurs SSP, épidémiologie de terrain.
+* **Outils & Recherche :** biostatistique, rédaction médicale, outils bureautiques et numériques.
+* **Langues :** Arabe (langue maternelle), Français (courant), Anglais (professionnel).

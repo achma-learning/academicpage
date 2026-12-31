@@ -8,8 +8,6 @@
   margin-top: 2em;
   padding-left: 1em;
   padding-right: 1em;
-  animation: intro 0.3s both;
-  animation-delay: 0.35s;
 
   @include breakpoint($x-large) {
     max-width: $x-large;
@@ -36,7 +34,7 @@
 
 .page__title {
   margin-top: 0;
-  line-height: 1;
+  line-height: 1.2;
 
   & + .page__meta {
     margin-top: -0.5em;
@@ -49,14 +47,17 @@
 }
 
 .page__content {
+  max-width: 720px;
 
   h2 {
-    padding-bottom: 0.5em;
-    border-bottom: 1px solid var(--global-border-color);
+    margin-top: 2em;
+    padding-bottom: 0;
+    border-bottom: none;
   }
 
   p, li, dl {
     font-size: 1em;
+    line-height: 1.65;
   }
 
   /* paragraph indents */
@@ -74,6 +75,7 @@
 
   a {
     text-decoration: underline;
+    text-underline-offset: 0.2em;
 
     &:hover {
       text-decoration: underline;

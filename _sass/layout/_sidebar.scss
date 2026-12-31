@@ -21,7 +21,12 @@
     // Size the scroll area between the sticky top offset and the viewport bottom.
     height: auto;
     bottom: 0;
-    overflow-y: auto;               // Add scrollbar if the sidebar is too long
+    overflow-y: auto;               // Scrollable if sidebar is tall, without visible scrollbar chrome
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    &::-webkit-scrollbar {
+      display: none;
+    }
     position: fixed;
     padding-top: $masthead-height;
   }
@@ -156,11 +161,11 @@
   }
 
   img {
-    max-width: 175px;
+    max-width: 140px;
     border-radius: 50%;
 
     @include breakpoint($large) {
-      padding: 5px;
+      padding: 0;
       border: 1px solid var(--global-border-color);
     }
   }

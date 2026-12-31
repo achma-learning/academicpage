@@ -9,6 +9,9 @@ main:
   - title: "Communications"
     url: /talks/
 
+  - title: "العربية"
+    url: /ar/
+
   # - title: "Enseignement"
   #   url: /teaching/
 

@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<p class="lang-switch"><a href="{{ base_path }}/ar/cv/">العربية</a></p>
+
 <p style="margin-bottom: 1.75em;">
   <a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary" download>
     <i class="fas fa-file-pdf" aria-hidden="true"></i>&nbsp; Télécharger le CV (PDF)

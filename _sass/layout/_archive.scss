@@ -40,6 +40,23 @@
   }
 }
 
+.rtl-content {
+  direction: rtl;
+  text-align: right;
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+
+  ul, ol {
+    padding-right: 1.5em;
+    padding-left: 0;
+  }
+}
+
+.lang-switch {
+  margin-top: 0;
+  margin-bottom: 1.25em;
+  font-size: 0.9em;
+}
+
 .archive__subtitle {
   margin: 1.414em 0 0;
   padding-bottom: 0.5em;

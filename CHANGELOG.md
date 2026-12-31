@@ -15,6 +15,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 _Changes since the last dated section._
 
+### Added
+- Project documentation suite (`CONTEXT.md`, `AGENTS.md`, `CHANGELOG.md`, `TRAJECTORY.md`, `README.md`, `TROUBLESHOOTING.md`) replacing lowercase `context.md`; GitHub Actions Pages build & deploy passed. `(dd9ed45)` ✅ verified (dd9ed45)
+
 ---
 
 ## 2026-12-31 — Upstream Academic Pages v0.9 sync

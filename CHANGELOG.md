@@ -16,6 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _Changes since `v0.9-stable`._
 
 ### Changed
+- Tailored `_pages/about.md`, `_pages/cv.md`, and `_data/navigation.yml` (`Publications`, `Talks`, `Teaching`, `CV`) for a Medical CV + PhD Candidate profile with direct `Download CV (PDF)` buttons linking to `files/cv.pdf` and clean button/archive typography. `(783ad40)`
 - Simplified site into a minimalist layout: trimmed top nav to 4 core links (`_data/navigation.yml`), replaced template tutorial in `_pages/about.md` with a concise bio layout, unpinned and simplified the footer (`_includes/footer.html`, `_sass/layout/_footer.scss`), hid sidebar scrollbar chrome (`_sass/layout/_sidebar.scss`), disabled default share/comments/related blocks (`_config.yml`), and removed staggered intro animations (`_sass/layout/_masthead.scss`, `_sass/layout/_page.scss`). `(3f04911)`
 
 ---

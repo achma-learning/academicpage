@@ -1,5 +1,5 @@
 # Academic Pages (`achma-learning/academicpage`) — AI Context File
-_Last synced: 2026-12-31 @ dd9ed45_
+_Last synced: 2026-12-31 @ 48540df_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** A personal academic portfolio and blog website built from the Academic Pages Jekyll template and hosted on GitHub Pages.
@@ -59,8 +59,8 @@ _Last synced: 2026-12-31 @ dd9ed45_
 - **Skip on cleanup passes:** `_includes/base_path` (used across layouts/includes for URL prefixing), `_sass/vendor/breakpoint/` & `_sass/vendor/susy/` (grid system still imported by `assets/css/main.scss`), `talkmap/leaflet_dist/` (vendored map clustering assets).
 
 ## 7. Current State
-- **Last shipped:** Synced upstream `academicpages/academicpages.github.io` (`v0.9` through `c433dbd`) in `92de7f4`, added the 5-file documentation suite + `AGENTS.md` in `dd9ed45`, and verified GitHub Actions Pages deploy succeeds (`.github/workflows/jekyll.yml`).
-- **Working on now:** Ready to personalize `_config.yml`, `_pages/about.md`, and content collections.
+- **Last shipped:** Set `site_theme: "air"` and pointed `url`/`baseurl`/`repository` to `https://achma-learning.github.io/academicpage` (`48540df`); GitHub Actions Pages deploy verified.
+- **Working on now:** Ready to replace remaining placeholder bio/profile info in `_config.yml`, `_pages/about.md`, and content collections.
 - **Next up:** See `TRAJECTORY.md`.
 
 ## 8. Update Protocol (Verbatim)

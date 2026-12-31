@@ -1,5 +1,5 @@
 # TRAJECTORY
-_Last synced: 2026-12-31 @ dd9ed45 · built from: my requests (chat, original `context.md`) + git log (0 GitHub issues found)_
+_Last synced: 2026-12-31 @ 48540df · built from: my requests (chat, original `context.md`) + git log (0 GitHub issues found)_
 
 ## 🎯 Destination (Final Desired Version)
 A live personal academic portfolio website on GitHub Pages built on the Academic Pages Jekyll template. It stays up to date with upstream `academicpages/academicpages.github.io` architecture, design, and build fixes—applied only after my confirmation—while preserving all of my personal content and configuration, and stays easy for me or any AI assistant to pick up cold.
@@ -21,7 +21,9 @@ A live personal academic portfolio website on GitHub Pages built on the Academic
 ## 🧭 Current To-Do List (Turn-by-Turn)
 
 ### Now _(next turns — max 3)_
-- [ ] **T011** `[M3]` — Personalize `_config.yml` and `_pages/about.md` — replace default "Your Name" / `academicpages.github.io` placeholders with real info · `(CONTEXT §1)`
+- [ ] **T011** `[M3]` — Personalize `_config.yml` and `_pages/about.md` — replace default "Your Name" / placeholder bio with real info · `(CONTEXT §1)`
+  - [x] Set `url`, `baseurl`, `repository`, and `site_theme: "air"` in `_config.yml` · `(48540df)`
+  - [ ] Fill in author name, bio, avatar, links, and `_pages/about.md`
 - [ ] **T012** `[M3]` — Replace sample content in `_publications/`, `_talks/`, `_teaching/`, `_portfolio/`, `_posts/`, and `_pages/cv.md` — populate real academic content · `(CONTEXT §4)`
 
 ### Next _(upcoming turns — max 7, in order)_

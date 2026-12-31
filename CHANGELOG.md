@@ -18,6 +18,9 @@ _Changes since the last dated section._
 ### Added
 - Project documentation suite (`CONTEXT.md`, `AGENTS.md`, `CHANGELOG.md`, `TRAJECTORY.md`, `README.md`, `TROUBLESHOOTING.md`) replacing lowercase `context.md`; GitHub Actions Pages build & deploy passed. `(dd9ed45)` ✅ verified (dd9ed45)
 
+### Changed
+- Configured `_config.yml` with `site_theme: "air"`, `url: "https://achma-learning.github.io"`, `baseurl: "/academicpage"`, and `repository: "achma-learning/academicpage"`. `(48540df)`
+
 ---
 
 ## 2026-12-31 — Upstream Academic Pages v0.9 sync

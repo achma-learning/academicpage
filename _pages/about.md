@@ -9,13 +9,25 @@ redirect_from:
 
 {% include base_path %}
 
-Short introduction about yourself, your research focus, and what you are currently working on.
+I am a **Ph.D. Candidate** in *[Field / Department]* at *[University]* with a background in **Medicine** (*[Medical School / Clinical Specialty]*). My work bridges clinical practice and academic research, focusing on *[concise 1–2 sentence description of your thesis and research mission]*.
 
 ## Research Interests
-- Topic or area 1
-- Topic or area 2
-- Topic or area 3
+- *[Primary research area / clinical domain]*
+- *[Secondary research area / methodology]*
+- *[Translational or interdisciplinary topic]*
 
-## Selected Work
-- Highlight a key [publication]({{ base_path }}/publications/), [talk]({{ base_path }}/talks/), or [project]({{ base_path }}/portfolio/) here.
-- View my full [CV]({{ base_path }}/cv/).
+## Recent Highlights
+- **YYYY:** *[New publication, conference presentation, or milestone]*
+- **YYYY:** *[Clinical training, fellowship, or doctoral milestone]*
+
+## Curriculum Vitae
+You can read my full academic and medical CV on the [CV page]({{ base_path }}/cv/) or download a PDF copy directly.
+
+<p style="margin-top: 1em;">
+  <a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary" download>
+    <i class="fas fa-file-pdf" aria-hidden="true"></i>&nbsp; Download CV (PDF)
+  </a>
+  <a href="{{ base_path }}/publications/" class="btn btn--inverse" style="margin-left: 0.5em;">
+    Publications
+  </a>
+</p>

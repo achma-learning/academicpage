@@ -1,4 +1,4 @@
-# Top navigation links (minimalist default — uncomment any section to show it)
+# Top navigation links (minimalist Medical & PhD Candidate layout — uncomment any section to show it)
 main:
   - title: "Publications"
     url: /publications/
@@ -6,14 +6,14 @@ main:
   - title: "Talks"
     url: /talks/
 
-  - title: "Portfolio"
-    url: /portfolio/
+  - title: "Teaching"
+    url: /teaching/
 
   - title: "CV"
     url: /cv/
 
-  # - title: "Teaching"
-  #   url: /teaching/
+  # - title: "Portfolio"
+  #   url: /portfolio/
 
   # - title: "Blog"
   #   url: /year-archive/

@@ -14,8 +14,13 @@
     @include prefix(0.5 of 12);
   }
 
+  p, li {
+    line-height: 1.65;
+  }
+
   a {
     text-decoration: underline;
+    text-underline-offset: 0.2em;
 
     &:hover {
       text-decoration: underline;
@@ -23,6 +28,14 @@
       img {
         box-shadow: 0 0 10px rgba(#000, 0.25);
       }
+    }
+  }
+
+  a.btn {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: none;
     }
   }
 }

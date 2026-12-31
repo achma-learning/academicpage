@@ -1,11 +1,11 @@
 # TRAJECTORY
-_Last synced: 2026-12-31 @ 48540df · built from: my requests (chat, original `context.md`) + git log (0 GitHub issues found)_
+_Last synced: 2026-12-31 @ 3f04911 · built from: my requests (chat, original `context.md`) + git log (0 GitHub issues found)_
 
 ## 🎯 Destination (Final Desired Version)
-A live personal academic portfolio website on GitHub Pages built on the Academic Pages Jekyll template. It stays up to date with upstream `academicpages/academicpages.github.io` architecture, design, and build fixes—applied only after my confirmation—while preserving all of my personal content and configuration, and stays easy for me or any AI assistant to pick up cold.
+A live, minimalist personal academic portfolio website on GitHub Pages built on the Academic Pages Jekyll template. It stays up to date with upstream `academicpages/academicpages.github.io` architecture, design, and build fixes—applied only after my confirmation—while preserving all of my personal content and configuration, and stays easy for me or any AI assistant to pick up cold.
 
 **Arrived when:**
-- [x] Core template architecture, design, and CI build are synced to upstream `v0.9` (`c433dbd`) without upstream maintainer clutter.
+- [x] Core template architecture, design, and CI build are synced to upstream `v0.9` (`c433dbd`) without upstream maintainer clutter and archived as a downloadable GitHub Release (`v0.9-stable`).
 - [x] All 5 project docs (`CONTEXT.md`, `CHANGELOG.md`, `TRAJECTORY.md`, `README.md`, `TROUBLESHOOTING.md`) and `AGENTS.md` are committed and pushed.
 - [ ] `_config.yml`, `_pages/about.md`, and collections reflect my real profile and content instead of template placeholders.
 - [x] GitHub Pages deploys cleanly from `.github/workflows/jekyll.yml` on push to `master`.
@@ -13,16 +13,16 @@ A live personal academic portfolio website on GitHub Pages built on the Academic
 ## 🗺️ Route Overview — Milestones (Bird's-Eye View)
 | Status | Milestone | Goal (reached when…) | Tasks |
 |---|---|---|---|
-| ✅ | **M1 — Template Foundation & Upstream Sync** | Repo initialized and synced to upstream `v0.9` architecture/design/build stack | `T001–T003` |
+| ✅ | **M1 — Template Foundation & Upstream Sync** | Repo initialized, synced to upstream `v0.9`, and archived as `v0.9-stable` release | `T001–T003, T016` |
 | ✅ | **M2 — Project Documentation Suite** | All 5 docs + `AGENTS.md` are written, committed, and pushed to GitHub | `T004–T009` |
-| 📍 | **M3 — Personalization & GitHub Pages Launch** | Default placeholder profile/content replaced and GitHub Actions Pages deploy verified | `T010–T012` |
+| 📍 | **M3 — Personalization & Minimalist Launch** | Minimalist design applied, placeholder profile/content replaced, and Pages deploy verified | `T010–T012, T017` |
 | ⏭️ | **M4 — Ongoing Upstream Maintenance** | Future upstream template fixes checked and synced only with my approval | `T013` |
 
 ## 🧭 Current To-Do List (Turn-by-Turn)
 
 ### Now _(next turns — max 3)_
 - [ ] **T011** `[M3]` — Personalize `_config.yml` and `_pages/about.md` — replace default "Your Name" / placeholder bio with real info · `(CONTEXT §1)`
-  - [x] Set `url`, `baseurl`, `repository`, and `site_theme: "air"` in `_config.yml` · `(48540df)`
+  - [x] Set `url`, `baseurl`, and `repository` in `_config.yml` · `(48540df, f791cac)`
   - [ ] Fill in author name, bio, avatar, links, and `_pages/about.md`
 - [ ] **T012** `[M3]` — Replace sample content in `_publications/`, `_talks/`, `_teaching/`, `_portfolio/`, `_posts/`, and `_pages/cv.md` — populate real academic content · `(CONTEXT §4)`
 
@@ -36,6 +36,8 @@ A live personal academic portfolio website on GitHub Pages built on the Academic
 - _(None currently.)_
 
 ## ✔️ Passed — Done (latest 10)
+- [x] **T017** `[M3]` — Simplify layout and styles into a minimalist, low-noise design (4-link nav, concise homepage, unpinned single-line footer, hidden sidebar scrollbar, no share/related clutter) · `(3f04911, chat)`
+- [x] **T016** `[M1]` — Tag and publish current stable upstream snapshot as GitHub Release `v0.9-stable` with downloadable Source code `.zip` · `(9563cfd, chat)`
 - [x] **T010** `[M3]` — Configure GitHub Pages source to "GitHub Actions" and verify `.github/workflows/jekyll.yml` deploy succeeded · `(dd9ed45, chat)`
 - [x] **T009** `[M2]` — Commit and push documentation updates to `origin/master` · `(dd9ed45)`
 - [x] **T008** `[M2]` — Create `TROUBLESHOOTING.md` with known build/runtime gotchas and verbatim errors · `(dd9ed45)`
@@ -43,9 +45,7 @@ A live personal academic portfolio website on GitHub Pages built on the Academic
 - [x] **T006** `[M2]` — Create `TRAJECTORY.md` with destination, milestones, and turn-by-turn tasks · `(dd9ed45)`
 - [x] **T005** `[M2]` — Create `CHANGELOG.md` with full forensic history from initial commit through `v0.9` sync · `(dd9ed45)`
 - [x] **T004** `[M2]` — Replace lowercase `context.md` with `CONTEXT.md` and create `AGENTS.md` pointer · `(dd9ed45)`
-- [x] **T003** `[M1]` — Sync architecture, design, and build updates from `academicpages/academicpages.github.io` (`v0.9` through `c433dbd`) · `(92de7f4, chat)`
-- [x] **T002** `[M1]` — Document upstream sync policy (keep user data, ask confirmation first) in `context.md` · `(aed2c40)`
-- [x] **T001** `[M1]` — Initialize repository from Academic Pages template and generate initial talk map · `(68123e6, bab2da6)`
+- [x] **T003** `[M1]` — Sync architecture, design, and build updates from `academicpages/academicpages.github.io` (`v0.9` through `c433dbd`) · `(92de7f4, f791cac, chat)`
 
 ## ❌ Off-Route — Won't Do
 - **T014** — Copy upstream-only maintainer workflows (`bad-pr.yml`, `close-llm-run.yml`, `lock-closed-cron.yml`, issue/PR templates, `.github/CONTRIBUTING.md`) — why not: template-repo governance noise that does not belong in a personal portfolio repo · `(chat)`

@@ -1,5 +1,5 @@
 # Academic Pages (`achma-learning/academicpage`) — AI Context File
-_Last synced: 2026-12-31 @ f791cac_
+_Last synced: 2026-12-31 @ 3f04911_
 
 ## 1. What This Is (Plain English)
 - **In one sentence:** A personal academic portfolio and blog website built from the Academic Pages Jekyll template and hosted on GitHub Pages.
@@ -59,8 +59,8 @@ _Last synced: 2026-12-31 @ f791cac_
 - **Skip on cleanup passes:** `_includes/base_path` (used across layouts/includes for URL prefixing), `_sass/vendor/breakpoint/` & `_sass/vendor/susy/` (grid system still imported by `assets/css/main.scss`), `talkmap/leaflet_dist/` (vendored map clustering assets).
 
 ## 7. Current State
-- **Last shipped:** Matched upstream `academicpages/academicpages.github.io` (`c433dbd`) verbatim across all site files (`site_theme: "default"`, sample permalinks, and talkmap) while keeping `achma-learning.github.io/academicpage` URLs and excluding root doc files from `_site/` (`f791cac`).
-- **Working on now:** Ready to replace placeholder bio/profile info in `_config.yml`, `_pages/about.md`, and content collections.
+- **Last shipped:** Published stable upstream snapshot as GitHub Release [`v0.9-stable`](https://github.com/achma-learning/academicpage/releases/tag/v0.9-stable) (`9563cfd`) with downloadable zip, then applied a minimalist low-noise design pass (`3f04911`: 4-item nav, concise homepage, unpinned single-line footer, hidden sidebar scrollbar chrome, disabled share/comments/related clutter, cleaner typography).
+- **Working on now:** Ready to fill in personal bio, avatar, links, and content collections.
 - **Next up:** See `TRAJECTORY.md`.
 
 ## 8. Update Protocol (Verbatim)

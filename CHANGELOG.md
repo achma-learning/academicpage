@@ -13,7 +13,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ---
 
 ## [Unreleased]
-_Changes since the last dated section._
+_Changes since `v0.9-stable`._
+
+### Changed
+- Simplified site into a minimalist layout: trimmed top nav to 4 core links (`_data/navigation.yml`), replaced template tutorial in `_pages/about.md` with a concise bio layout, unpinned and simplified the footer (`_includes/footer.html`, `_sass/layout/_footer.scss`), hid sidebar scrollbar chrome (`_sass/layout/_sidebar.scss`), disabled default share/comments/related blocks (`_config.yml`), and removed staggered intro animations (`_sass/layout/_masthead.scss`, `_sass/layout/_page.scss`). `(3f04911)`
+
+---
+
+## [v0.9-stable] — 2026-12-31 — tag v0.9-stable (9563cfd) ✅ known good
 
 ### Added
 - Project documentation suite (`CONTEXT.md`, `AGENTS.md`, `CHANGELOG.md`, `TRAJECTORY.md`, `README.md`, `TROUBLESHOOTING.md`) replacing lowercase `context.md`; GitHub Actions Pages build & deploy passed. `(dd9ed45)` ✅ verified (dd9ed45)
@@ -66,7 +73,8 @@ _Changes since the last dated section._
 
 ---
 
-[Unreleased]: https://github.com/achma-learning/academicpage/compare/92de7f4...HEAD
+[Unreleased]: https://github.com/achma-learning/academicpage/compare/v0.9-stable...HEAD
+[v0.9-stable]: https://github.com/achma-learning/academicpage/releases/tag/v0.9-stable
 
 ---
 

@@ -1,96 +1,79 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# Academic Page
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
+> A personal academic portfolio and blog built on Jekyll and GitHub Pages, kept in sync with upstream Academic Pages without losing your own content.
 
-# Getting Started
+**Quick start:** 1. `bundle install && npm install` · 2. `npm run build:js && bundle exec jekyll serve -l -H localhost` · 3. Open `http://localhost:4000` to preview your site.
 
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Set site-wide configuration and add your content.
-1. Upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+![Academic Pages light theme preview](./images/themes/homepage-light.png)
 
-See more info at https://academicpages.github.io/
+## What it is
 
-## Running locally
+This is my personal academic website repo, based on the [Academic Pages](https://github.com/academicpages/academicpages.github.io) Jekyll template. It turns plain Markdown files into a static site with dedicated sections for publications, talks (with an interactive world map), teaching, portfolio items, blog posts, and a CV.
 
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
+The one intentional quirk here: template architecture and design updates are synced selectively from upstream (after confirmation), while personal content stays untouched and upstream maintainer noise stays out.
 
-1. Clone the repository and made updates as detailed above.
+## Install & run
 
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try run `sudo apt install ruby-dev ruby-bundler nodejs` again.
-
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
-
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change to Markdown (*.md) and HTML files, while changes to the core template and configuration (i.e., `_config.yml`) will require stoping and restarting Jekyll.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-You can build and execute the container by running the following command in the repository:
+Requires **Ruby 3.1+**, **Bundler**, and **Node.js 20+** (CI runs Ruby `3.1` and Node `24`).
 
 ```bash
-chmod -R 777 .
-docker compose up
+# 1. Install Ruby and Node dependencies (Linux/WSL may need: sudo apt install ruby-dev ruby-bundler nodejs build-essential)
+bundle config set --local path 'vendor/bundle'
+bundle install
+npm install
+
+# 2. Compile the minified JS bundle (assets/js/main.min.js is built at compile time, not committed)
+npm run build:js
+
+# 3. Start the local Jekyll server with live reload
+bundle exec jekyll serve -l -H localhost
 ```
 
-You should now be able to access the website from `localhost:4000`.
+Open `http://localhost:4000`. Markdown and HTML edits refresh automatically; edits to `_config.yml` require restarting Jekyll.
 
-### Using the DevContainer in VS Code
+**VS Code DevContainer:** Open the repo in VS Code and run **Dev Containers: Reopen in Container** — it boots Docker and starts Jekyll on port `4000` automatically. (Note: running plain `docker compose up` sleeps by default for DevContainer compatibility; pass `jekyll serve -H 0.0.0.0 -w --config _config.yml,_config_docker.yml` if running Docker directly.)
 
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development container configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
+**Deploy:** Push to `master`. `.github/workflows/jekyll.yml` builds `assets/js/main.min.js` and deploys `_site` to GitHub Pages (make sure **Settings → Pages → Source** is set to **GitHub Actions**).
 
-# Maintenance
+## Usage
 
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
+To make the site yours, edit `_config.yml` (site title, `url`, `site_theme`, and `author` sidebar links) and `_pages/about.md` (the homepage).
 
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
+You can also bulk-generate publication pages from a CSV or TSV using the pure-Python generator:
 
-## Bugfixes and enhancements
+```bash
+cd markdown_generator
+python3 publications.py
+```
 
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
+This reads `publications.tsv` (or `publications.csv`) and writes Markdown files into `_publications/`. Put PDFs or slides in `files/` and they will be served at `/files/<filename>`.
 
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize. If you want to save your various .yml configuration files and markdown files, you can delete the repository and fork it again. Or you can manually patch.
+## What's new
+
+- **2026-12-31** — synced upstream Academic Pages `v0.9` architecture: Jekyll `4.4.1` GitHub Actions deploy, Font Awesome `6.7.2`, lazy-loaded Plotly/Mermaid, contrast dark theme, default Open Graph previews, and stdlib CSV generators. [Full changelog →](./CHANGELOG.md)
+
+## Why I built this
+
+I wanted a fast, low-maintenance academic portfolio on GitHub Pages where everything is just Markdown in git—no database, no CMS, and no wrestling with theme boilerplate—while still being able to pull in upstream Academic Pages bug fixes and design upgrades cleanly.
+
+## License
+
+MIT — see [`LICENSE`](./LICENSE) (originally forked from Michael Rose's Minimal Mistakes theme via Academic Pages).
+
+## See also
+
+- [`CONTEXT.md`](./CONTEXT.md) — for AI assistants joining the project
+- [`CHANGELOG.md`](./CHANGELOG.md) — what shipped when
+- [`TRAJECTORY.md`](./TRAJECTORY.md) — the final goal and the to-do list
+- [`TROUBLESHOOTING.md`](./TROUBLESHOOTING.md) — errors, gotchas, and fixes
 
 ---
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
 
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+## Update Protocol (Verbatim)
+> **For the AI Assistant:** When asked to "Update README.md":
+> 1. Re-read `README.md`, `CONTEXT.md`, manifest files, and `CHANGELOG.md`'s top section.
+> 2. Refresh the "What's new" line from the latest dated `CHANGELOG.md` entry.
+> 3. Verify install/run commands by reading the entry-point file and `package.json` `scripts`. If they drift from the README, **trust the code** and rewrite the README. Make the **Quick start** line match.
+> 4. Preserve human-written voice (jokes, opinions, the one weird detail). Rewrite only the corporate-sounding sections.
+> 5. Keep total length 60–180 lines. If a section is empty, omit it — don't leave headers with no content.
+> 6. Never invent screenshots, demo URLs, or stats. `_TODO_` placeholders are honest; fabrications poison trust.

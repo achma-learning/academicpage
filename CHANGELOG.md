@@ -19,6 +19,7 @@ _Changes since the last dated section._
 - Project documentation suite (`CONTEXT.md`, `AGENTS.md`, `CHANGELOG.md`, `TRAJECTORY.md`, `README.md`, `TROUBLESHOOTING.md`) replacing lowercase `context.md`; GitHub Actions Pages build & deploy passed. `(dd9ed45)` ✅ verified (dd9ed45)
 
 ### Changed
+- Reverted `site_theme` to `"default"`, synced remaining sample permalink fixes and `talkmap/` files verbatim from upstream `c433dbd`, and excluded root doc `.md` files from `_site/` in `_config.yml`. `(f791cac)`
 - Configured `_config.yml` with `site_theme: "air"`, `url: "https://achma-learning.github.io"`, `baseurl: "/academicpage"`, and `repository: "achma-learning/academicpage"`. `(48540df)`
 
 ---

@@ -15,6 +15,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 _Changes since `v0.9-stable`._
 
+### Added
+- Arabic (`RTL`) translation for homepage (`_pages/about-ar.md` → `/ar/`) and CV (`_pages/cv-ar.md` → `/ar/cv/`) with `.rtl-content` styles (`_sass/layout/_archive.scss`) and one-click `العربية` / `Français` links (`_data/navigation.yml`, `_pages/cv.md`). `(5abeaa4)`
+
 ### Changed
 - Focused site and CV in French (`locale: "fr-FR"`, `_data/navigation.yml`, `_pages/about.md`, `_pages/cv.md`) on **Médecin Chef de Centre de Santé au Maroc** (ESSP, soins de santé primaires, santé publique, et recherche) with direct PDF CV download links (`files/cv.pdf`). `(4662316)`
 - Tailored `_pages/about.md`, `_pages/cv.md`, and `_data/navigation.yml` (`Publications`, `Talks`, `Teaching`, `CV`) for a Medical CV + PhD Candidate profile with direct `Download CV (PDF)` buttons linking to `files/cv.pdf` and clean button/archive typography. `(783ad40)`
